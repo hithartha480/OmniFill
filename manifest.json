@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "OmniFill - Forms Auto-Filler",
+  "version": "1.0.0",
+  "description": "Fill Google Forms from your own question fields and candidate profiles. Data stays in your browser.",
+  "permissions": ["storage"],
+  "action": { "default_popup": "popup.html", "default_title": "OmniFill" },
+  "options_page": "options.html",
+  "content_scripts": [{ "matches": ["https://docs.google.com/forms/*"], "js": ["content.js"], "run_at": "document_idle" }]
+}

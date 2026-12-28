@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>OmniFill dashboard</title><link rel="stylesheet" href="styles.css"></head>
+<body>
+<main>
+  <h1><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 10-13h-7z"/></svg>OmniFill</h1>
+  <p>Changes save automatically and stay in this browser.</p>
+  <div id="status" role="status"></div>
+  <section>
+    <h2>Questions</h2>
+    <p>Use the wording your forms use. The key is an optional second name to match.</p>
+    <div id="questions"></div>
+    <button id="addQuestion">Add question</button>
+  </section>
+  <section>
+    <h2>Candidates</h2>
+    <div class="bar">
+      <select id="candidate" aria-label="Active candidate"></select>
+      <button id="addCandidate">Add candidate</button>
+      <button id="deleteCandidate" class="danger">Delete candidate</button>
+    </div>
+    <div id="answers"></div>
+  </section>
+</main>
+<script src="options.js"></script>
+</body>
+</html>
